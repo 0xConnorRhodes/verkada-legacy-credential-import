@@ -1,0 +1,15 @@
+# Real credentials and customer data never enter version control.
+config.env
+.env
+customer_data/
+
+# Run outputs. Customer CSVs dropped in the repo root are covered by
+# the blanket CSV rule; only the synthetic examples are tracked.
+*.csv
+!examples/*.csv
+*.log
+
+# Local agent and learning material stays untracked.
+learnings/
+AGENTS.md
+CLAUDE.md

@@ -1,0 +1,5 @@
+firstName,lastName,email
+Alice,Example,alice.example@example.com
+Bob,Example,bob.example@example.com
+Dana,Duplicate,dana.one@example.com
+Dana,Duplicate,dana.two@example.com
